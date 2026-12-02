@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Lumina Chat</string>
+    <string name="cd_open_drawer">बातचीत मेनू खोलें</string>
+    <string name="cd_new_chat">नई चैट शुरू करें</string>
+    <string name="cd_attach_image">फ़ोटो संलग्न करें</string>
+    <string name="cd_remove_attachment">संलग्न फ़ोटो हटाएँ</string>
+    <string name="cd_send_message">संदेश भेजें</string>
+    <string name="cd_stop_generation">उत्तर रोकें</string>
+    <string name="cd_copy_message">संदेश कॉपी करें</string>
+    <string name="cd_copy_code">कोड कॉपी करें</string>
+    <string name="cd_regenerate">फिर से उत्तर प्राप्त करें</string>
+    <string name="cd_delete_chat">चैट हटाएँ</string>
+    <string name="cd_lumina_emblem">Lumina AI सहायक प्रतीक</string>
+    <string name="cd_attached_image">संलग्न फ़ोटो पूर्वावलोकन</string>
+    <string name="welcome_title">मैं आपकी क्या मदद कर सकता हूँ?</string>
+    <string name="welcome_subtitle">अंग्रेज़ी या हिन्दी में कोई भी सवाल पूछें — विज्ञान, गणित, शिक्षा, तकनीक या रोज़मर्रा के विषय।</string>
+    <string name="security_badge">Firebase App Check से सुरक्षित • ऐप में कोई API कुंजी नहीं</string>
+    <string name="input_placeholder">Lumina को संदेश लिखें…</string>
+    <string name="new_chat_label">नई चैट</string>
+    <string name="recent_chats_header">हाल की बातचीत</string>
+    <string name="no_recent_chats">आपकी बातचीत यहाँ दिखाई देगी</string>
+    <string name="model_sheet_title">मॉडल और सहायक शैली</string>
+    <string name="copied_feedback">क्लिपबोर्ड पर कॉपी किया गया</string>
+    <string name="retry_label">पुनः प्रयास करें</string>
+    <string name="dismiss_label">बंद करें</string>
+    <string name="error_timeout">उत्तर मिलने में समय समाप्त हो गया। कृपया अपना नेटवर्क जांचें और पुनः प्रयास करें।</string>
+    <string name="error_no_network">इंटरनेट कनेक्शन नहीं मिला। कृपया नेटवर्क जांचें और पुनः प्रयास करें।</string>
+    <string name="error_empty_response">Gemini से कोई उत्तर नहीं मिला। कृपया पुनः प्रयास करें।</string>
+    <string name="thinking_default">सोच रहा हूँ…</string>
+    <string name="thinking_fallback">तेज़ मॉडल पर स्विच किया जा रहा है…</string>
+</resources>

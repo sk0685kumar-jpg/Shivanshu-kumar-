@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Lumina Chat</string>
+    <string name="cd_open_drawer">Open conversations menu</string>
+    <string name="cd_new_chat">Start new chat</string>
+    <string name="cd_attach_image">Attach image</string>
+    <string name="cd_remove_attachment">Remove attached image</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_stop_generation">Stop generating response</string>
+    <string name="cd_copy_message">Copy message</string>
+    <string name="cd_copy_code">Copy code</string>
+    <string name="cd_regenerate">Regenerate response</string>
+    <string name="cd_delete_chat">Delete conversation</string>
+    <string name="cd_lumina_emblem">Lumina AI assistant emblem</string>
+    <string name="cd_attached_image">Attached image preview</string>
+    <string name="welcome_title">What can I help with?</string>
+    <string name="welcome_subtitle">Ask anything, brainstorm ideas, write code, or analyze a photo.</string>
+    <string name="security_badge">Protected by Firebase App Check • No API key in app</string>
+    <string name="input_placeholder">Message Lumina…</string>
+    <string name="new_chat_label">New chat</string>
+    <string name="recent_chats_header">Recent conversations</string>
+    <string name="no_recent_chats">Your conversations appear here</string>
+    <string name="model_sheet_title">Model &amp; Assistant Style</string>
+    <string name="copied_feedback">Copied to clipboard</string>
+    <string name="retry_label">Retry</string>
+    <string name="dismiss_label">Dismiss</string>
+    <string name="error_timeout">Response timed out. Please check your connection and try again.</string>
+    <string name="error_no_network">No internet connection detected. Check your network and try again.</string>
+    <string name="error_empty_response">Gemini returned an empty response. Please try again.</string>
+    <string name="thinking_default">Thinking…</string>
+    <string name="thinking_fallback">Switching to fast model…</string>
+</resources>

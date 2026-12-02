@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Chat",
+  "description": "A clean ChatGPT-style Android AI assistant powered by Gemini with streaming replies and zero hardcoded API keys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
